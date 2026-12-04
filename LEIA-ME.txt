@@ -1,0 +1,2 @@
+Arquivos soltos (sem pastas) para enviar ao GitHub pelo celular:
+index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png, maskable-512.png
